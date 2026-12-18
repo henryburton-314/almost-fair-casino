@@ -1,0 +1,1 @@
+"""Six Dice demo server."""
